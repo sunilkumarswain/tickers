@@ -38,3 +38,4 @@ tsm
 uber
 vrt
 wpm
+mstr
