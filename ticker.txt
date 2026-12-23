@@ -35,7 +35,6 @@ nxt
 pdd
 ppl
 rcl
-rtx
 schw
 se
 skhy
