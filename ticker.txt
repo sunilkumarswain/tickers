@@ -40,7 +40,6 @@ se
 skhy
 smci
 spgi
-tcom
 tmo
 trgp
 tsm
