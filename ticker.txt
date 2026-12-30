@@ -21,6 +21,7 @@ fslr
 ftai
 goog
 iren
+lrcx
 lvs
 mara
 meli
@@ -29,6 +30,7 @@ mpwr
 msft
 mstr
 nflx
+now
 nvda
 nxt
 ppl
